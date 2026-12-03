@@ -1,0 +1,23 @@
+O grupo WhiteArmor publicou hoje (02/12) uma página de extorsão contra o Hospital Israelita Albert Einstein. Diz ter levado 164 GB de dados e pede US$ 12 milhões em bitcoin. Uma contagem regressiva marca 22/12 como data para liberar os arquivos.
+
+Segundo o grupo, os dados incluem 225.035 prontuários com CPF e informações clínicas, 48,9 milhões de registros de pesquisa da plataforma REDCap, 2,8 milhões de registros de recrutamento, 86.540 registros de salário, 62.214 perfis de funcionários e dados financeiros internos. Uma amostra de 1,6 MB foi publicada. A alegação não foi confirmada.
+
+O caso tem um antecedente. Em 8 de outubro, o Einstein confirmou que parte da base de pacientes foi acessada sem autorização, com suspeita identificada em 4 de agosto, e informou a ANPD e a Polícia Federal. A PF fez uma operação em Joinville com mandados de prisão. O WhiteArmor afirma que não é o autor preso. Isso não descarta que tenha obtido a mesma base por outro caminho, e só a análise da amostra responde se os dados são novos.
+
+Dois pontos ajudam a ler o anúncio. Os 48,9 milhões são registros, e não pacientes: no REDCap, cada resposta de formulário pode virar uma linha. E o grupo diz que não criptografou os sistemas. O hospital segue funcionando, e a pressão vem do prazo.
+
+Dado de saúde é dado sensível pela LGPD. Se a alegação se confirmar, pacientes ficam expostos a golpes que usam dados reais de exames.
+
+O que instituições de saúde podem fazer:
+- aplicar às bases de pesquisa o mesmo controle de acesso do prontuário;
+- inventariar exportações e cópias de dados de pesquisa, RH e recrutamento;
+- monitorar fóruns e validar a amostra antes do prazo do grupo;
+- preparar o aviso a pacientes sobre golpes com dados de exames.
+
+A Rhema valida amostras, mapeia a origem dos dados e apoia a resposta a incidentes em instituições de saúde.
+
+Se a sua instituição precisa avaliar a exposição dos dados de pacientes e pesquisas, fale com a gente: contato@rhematecnologia.com
+
+Instagram: instagram.com/rhema_tecnologia
+
+#Cibersegurança #Saúde #VazamentoDeDados #LGPD #RespostaAIncidentes #RhemaTecnologia
