@@ -1,0 +1,26 @@
+Na noite de 30/11, a Anthropic publicou quatro artigos teóricos sobre criptografia baseada em reticulados, produzidos com modelos Claude ainda não lançados e com provas verificadas por máquina. O principal descreve um algoritmo quântico contra variantes dos problemas Ring-LWE e Module-LWE, a base matemática do ML-KEM e do ML-DSA, os padrões pós-quânticos do NIST para troca de chaves e assinatura digital.
+
+O ataque é teórico. A própria Anthropic diz que não conseguiu transformá-lo em ataque prático contra os esquemas em uso, e o estudo não melhora ataques em computadores comuns. O Cryptography Incident Review Group, com 21 criptógrafos, classificou o custo do ataque como "galáctico": mesmo 2^1000 operações quânticas ficariam aquém do necessário contra os menores conjuntos de parâmetros. O grupo considera provável que o ataque seja refinado e acompanha se o custo pode cair.
+
+Em 02/12, NSA, CISA e ONCD afirmaram em declaração conjunta que os avanços não representam ameaça imediata e generalizada, e pediram que a migração para os padrões do NIST seja acelerada. Em 03/12, Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI e Oracle declararam apoio à orientação.
+
+A recomendação de migrar para algoritmos que acabaram de ser atacados tem explicação. O ataque publicado é muito mais caro que o algoritmo de Shor contra RSA e curvas elípticas, que um computador quântico de porte suficiente executaria. Adiar a migração mantém a dependência de algoritmos que cairiam com recursos quânticos muito menores. Dados interceptados hoje podem ser decifrados no futuro, e o risco cresce com a vida útil do dado.
+
+Os boatos de que a IA teria quebrado o RSA-2048 não têm fundamento. O BSI, agência alemã de segurança da informação, classificou as alegações como sem comprovação.
+
+O NIST já tem calendário: no IR 8547, RSA, ECDSA e ECDH ficam depreciados após 2030 e proibidos após 2035 nos padrões federais dos EUA.
+
+Por onde começar:
+- inventariar onde a empresa usa criptografia de chave pública: portais, APIs, VPNs, certificados e sistemas de fornecedores;
+- desativar TLS 1.0 e 1.1 e atualizar bibliotecas fora de suporte;
+- testar a troca de chaves híbrida com ML-KEM no TLS 1.3;
+- exigir de fornecedores um roteiro de suporte aos padrões pós-quânticos;
+- para dados de longa duração, avaliar combinações com algoritmos de outra base matemática, como o SLH-DSA e o HQC, com padrão previsto para 2027.
+
+A Rhema faz o inventário criptográfico, avalia protocolos e apoia o plano de migração.
+
+Para saber onde a sua empresa está nessa transição, fale com a gente: contato@rhematecnologia.com
+
+LinkedIn da Rhema: busque Rhema Tecnologia
+
+#Cibersegurança #CriptografiaPósQuântica #PQC #Criptografia #NIST #RhemaTecnologia
