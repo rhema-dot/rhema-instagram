@@ -1,0 +1,21 @@
+O CHU de Bordeaux, hospital universitário da França, confirmou ontem (04/12) que dados de identidade e de saúde de quase 4 milhões de pessoas, tirados do prontuário eletrônico, foram publicados na dark web.
+
+A estimativa mudou em poucos dias. A intrusão foi detectada em 23/11. Em 29/11, o hospital falava em cerca de 30 GB exfiltrados, 2 GB deles do prontuário. Em 04/12, a empresa de resposta a incidentes revisou os números para cima. O grupo Scarlettgroup, que reivindicou o ataque em 22/11, dizia ter 747 GB e dados de 3,9 milhões de pacientes e funcionários.
+
+Anúncio criminoso precisa de confirmação, porque pode ser inflado. Neste caso, a alegação ficou mais perto do número final que a primeira conta oficial. Por isso a amostra deve ser validada assim que a reivindicação aparece, sem descartar nem aceitar de saída o volume anunciado.
+
+O atendimento continuou funcionando. O dano está nos dados: além do prontuário, foi atingido um servidor de documentos administrativos, contratuais e jurídicos. O hospital registrou queixa, notificou a ANSSI e a CNIL e avisa que nunca pede senha ou dados bancários por telefone ou e-mail.
+
+No Brasil, o Hospital Israelita Albert Einstein enfrenta desde 02/12 uma alegação de extorsão do grupo WhiteArmor, ainda sem confirmação.
+
+O que hospitais podem fazer:
+- validar a amostra assim que o grupo publica a reivindicação;
+- comunicar em etapas datadas e marcar o que é provisório;
+- monitorar também servidores de documentos administrativos;
+- preparar o aviso a pacientes sobre golpes com dados reais.
+
+A Rhema valida amostras, mede a exposição e apoia a resposta a incidentes em instituições de saúde. Fale com a gente: contato@rhematecnologia.com
+
+LinkedIn da Rhema: busque Rhema Tecnologia
+
+#Cibersegurança #Saúde #VazamentoDeDados #RespostaAIncidentes #RhemaTecnologia
