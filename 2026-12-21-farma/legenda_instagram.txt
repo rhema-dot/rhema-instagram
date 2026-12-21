@@ -1,0 +1,13 @@
+Um vendedor num fórum criminoso diz ter os dados de uma rede de farmácias online da Espanha e de Portugal. Ele não diz qual é a empresa e não mostrou amostra. A alegação não foi verificada.
+
+Segundo o anúncio, publicado em 21/12, são cerca de 2,15 milhões de registros de clientes, com nome, e-mail, celular, endereço e histórico de pedidos, mais 193 mil registros fiscais de clientes empresariais e "tokens ativos" de sessão ou de API. O pacote completo sai por US$ 18 mil. Só os clientes, US$ 7.500. Só a parte empresarial, US$ 5.000.
+
+A empresa é descrita como uma rede de e-commerce farmacêutico que fatura mais de € 40 milhões por ano, com loja em Shopify Plus e gestão em Odoo. Essa é uma combinação comum também no varejo brasileiro.
+
+O detalhe que mais chama atenção são os tokens. Token de API dá acesso sem senha e sem MFA, e costuma ficar anos sem troca. Vale conferir em qualquer e-commerce: quem tem cada token, quando ele vence e quando foi trocado. Também vale deixar o ERP acessível pela internet só com MFA e origem restrita, e criar alerta para exportações grandes da base de clientes.
+
+A Rhema avalia a exposição de lojas virtuais e integrações e conduz a resposta quando há incidente. Fale com a gente: contato@rhematecnologia.com
+
+LinkedIn da Rhema: busque Rhema Tecnologia
+
+#cibersegurança #ecommerce #vazamentodedados #segurançadeapis #rhematecnologia

@@ -1,0 +1,21 @@
+Um vendedor num fórum criminoso diz ter os dados de uma rede de farmácias online da Península Ibérica. Ele não diz qual é a empresa, não mostrou amostra nem lista de arquivos e não tem histórico conhecido de vazamentos confirmados. A alegação não foi verificada.
+
+Segundo o anúncio, publicado em 21/12, o pacote reúne:
+- cerca de 2,15 milhões de registros de clientes na Espanha, em Portugal e em outros países da UE, com nome, e-mail, celular, endereço, histórico de pedidos e valor do cliente ao longo do tempo;
+- cerca de 193 mil registros fiscais de clientes empresariais;
+- "tokens ativos", que seriam credenciais de sessão ou de API.
+
+O preço é escalonado: US$ 18 mil pelo pacote completo, US$ 7.500 só pelos dados de consumidores e US$ 5.000 só pela parte empresarial. A empresa é descrita como uma rede de e-commerce farmacêutico com faturamento acima de € 40 milhões por ano, rodando Shopify Plus e Odoo.
+
+Mesmo sem confirmação, o anúncio aponta para três pontos que valem para qualquer e-commerce, inclusive no Brasil:
+- tokens de API e de integrações dão acesso sem senha e sem MFA e costumam ficar anos sem troca, então é preciso saber quem tem cada um, quando vence e quando foi trocado;
+- o ERP não deveria ficar acessível pela internet sem MFA e restrição de origem;
+- exportações grandes da base de clientes deveriam gerar alerta, porque é assim que milhões de registros saem de uma vez.
+
+Os dados fiscais de clientes empresariais também merecem atenção. Com eles, golpistas montam cobranças e notas falsas com aparência legítima, enviadas a quem de fato compra da empresa.
+
+A Rhema avalia a exposição de lojas virtuais, ERPs e integrações e conduz a resposta quando há incidente. Fale com a gente: contato@rhematecnologia.com
+
+Instagram: instagram.com/rhema_tecnologia
+
+#cibersegurança #ecommerce #vazamentodedados #segurançadeapis #rhematecnologia
