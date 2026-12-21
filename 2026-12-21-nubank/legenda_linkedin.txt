@@ -1,0 +1,21 @@
+120 milhões de registros do Nubank por US$ 3.430? A conta não fecha.
+
+Em 18/12, um anúncio na dark web passou a oferecer o que seriam dados de 120 milhões de clientes do Nubank, com nome, CPF, endereço, saldo e histórico de transações via Pix, boleto e cartão. No dia 19, o banco afirmou em nota que são falsas as alegações de vazamento e que os dados divulgados não pertencem a ele.
+
+O caso serve de roteiro para avaliar anúncios de vazamento:
+- preço: dados bancários reais de quase todos os clientes de um banco não seriam vendidos por US$ 3.430;
+- volume: 120 milhões de registros coincidem com a base inteira do Nubank, que passou de 112 milhões de clientes, e o próprio perfil que divulgou o alerta lembrou que registro não é cliente;
+- vendedor: sem histórico de invasões confirmadas;
+- amostra: bases com CPF e endereço de brasileiros circulam há anos e costumam ser recombinadas e reembaladas com o nome de marcas conhecidas.
+
+Nenhum desses sinais, sozinho, prova que o anúncio é falso. Juntos, e com a negativa do banco, indicam uma base montada para vender.
+
+O risco que continua é o golpe que aproveita a notícia. Mensagens "do Nubank" pedindo para confirmar dados ou proteger a conta, links para "verificar se você foi afetado" e ligações de falsa central citando o vazamento são o desdobramento esperado. A orientação para clientes é simples: abrir o app oficial, nunca o link.
+
+Para empresas, a lição é ter um processo pronto para quando o próprio nome aparecer num anúncio: analisar a amostra, comparar com vazamentos anteriores, decidir se há incidente e preparar a comunicação antes que a notícia corra. A Rhema faz essa triagem e conduz a resposta. Fale com a gente: contato@rhematecnologia.com
+
+Instagram: instagram.com/rhema_tecnologia
+
+Fontes: nota do Nubank à imprensa, TudoCelular, Seu Dinheiro e SpaceMoney (18 e 19/12/2026).
+
+#cibersegurança #vazamentodedados #inteligênciadeameaças #darkweb #rhematecnologia
