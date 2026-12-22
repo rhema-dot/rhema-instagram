@@ -1,0 +1,13 @@
+A MetLife, uma das maiores seguradoras do mundo, confirmou que dados dos seus portais de benefícios nos EUA foram expostos num ataque detectado em 18/11. A confirmação veio em 15/12, num comunicado à SEC, o regulador do mercado de capitais americano.
+
+Os portais são usados por empresas e funcionários para administrar seguro de vida, odontológico, invalidez e outros benefícios. A MetLife atende por eles mais de 55 mil empresas e cerca de 50 milhões de funcionários e dependentes nos EUA. A empresa tirou sistemas do ar por menos de um dia, chamou peritos externos e avisou a polícia, mas ainda não disse que dados foram expostos nem quantas pessoas foram afetadas. Não há indicação de impacto fora dos EUA.
+
+O caso faz parte de uma sequência. Em dezembro, a Principal Financial ficou dias com serviços fora do ar e a Athene informou o roubo de dados de um "número substancial" de pessoas.
+
+Para empresas de qualquer porte, a lição é sobre fornecedores. Quem administra benefícios, folha ou saúde guarda dados de todos os seus funcionários. Vale saber o que perguntar a esse fornecedor quando ele é atacado e avisar a equipe sobre golpes que usam o nome do benefício.
+
+A Rhema avalia o risco de fornecedores que guardam dados da sua empresa e conduz a resposta quando um deles é atacado. Fale com a gente: contato@rhematecnologia.com
+
+LinkedIn da Rhema: busque Rhema Tecnologia
+
+#cibersegurança #seguros #vazamentodedados #riscodeterceiros #rhematecnologia
