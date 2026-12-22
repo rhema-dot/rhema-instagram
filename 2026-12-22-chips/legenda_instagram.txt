@@ -1,0 +1,11 @@
+Desde 19/11, chips avançados de IA de empresas americanas, como as linhas H100, H200 e Blackwell da Nvidia, só podem ser enviados ao Brasil com licença do governo dos EUA. A regra vale também para Indonésia, Malásia, Singapura e Tailândia, e cada pedido é analisado caso a caso.
+
+O Departamento de Comércio americano diz que esses países têm risco elevado de desvio e que o objetivo é impedir que empresas chinesas usem data centers no exterior para treinar modelos de IA com chips restritos. O uso remoto dos chips passa a contar como exportação. A China acusa os EUA de ampliar indevidamente o conceito de segurança nacional. Pesquisadores ouvidos pela imprensa brasileira questionam a inclusão do Brasil, que não tem casos documentados de contrabando desses chips.
+
+Quem sente o efeito são provedores de nuvem, data centers e startups de IA que compram GPUs no Brasil. Empresas com sede nos EUA ficam dispensadas, mas precisam reportar informações todo mês. Os demais compradores terão de informar aos fornecedores quem são seus clientes, e o prazo das licenças ainda é desconhecido.
+
+A Rhema ajuda empresas a mapear infraestrutura, fornecedores e dados que essas regras passam a exigir. Fale com a gente: contato@rhematecnologia.com
+
+LinkedIn da Rhema: busque Rhema Tecnologia
+
+#inteligênciaartificial #semicondutores #datacenter #compliance #rhematecnologia

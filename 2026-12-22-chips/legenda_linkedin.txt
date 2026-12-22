@@ -1,0 +1,21 @@
+Desde 19/11, chips avançados de IA de empresas americanas só entram no Brasil com licença do governo dos EUA. A regra provisória do Bureau of Industry and Security (BIS), anunciada em 16/11, vale para Brasil, Indonésia, Malásia, Singapura e Tailândia, tratados como destinos com risco elevado de desvio. O prazo para comentários vai até 19/01/2027.
+
+O que muda:
+- exportações, reexportações e transferências de aceleradores como H100, H200 e Blackwell passam a depender de licença, analisada caso a caso;
+- empresas com sede nos EUA, como Google, Microsoft e Amazon, ficam dispensadas, mas precisam enviar relatórios mensais;
+- o acesso remoto aos chips por empresas com matriz na China passa a ser tratado como exportação;
+- sistemas de recomendação, como os de varejo e redes sociais, ficam fora do controle.
+
+A justificativa oficial é de segurança nacional: o BIS cita o uso de IA avançada para armas, ciberespionagem e ciberataques. A China acusa os EUA de usar o argumento para justificar controles comerciais. No Brasil, pesquisadores ouvidos pela BBC News Brasil apontam que o país não tem casos documentados de contrabando desses chips e veem a medida como efeito da disputa entre EUA e China. O Ministério do Desenvolvimento informou que a regra exige autorização, mas não proíbe as exportações.
+
+O efeito prático recai sobre quem compra ou opera capacidade de IA no país: provedores de nuvem, data centers e startups. Segundo a Mordor Intelligence, o Brasil tem 153 data centers em operação e 60 em construção, entre eles o da ByteDance no Pecém (CE), com 200 MW previstos na primeira fase, em 2027. Quem compra GPUs por meio de revendedores terá de informar dados sobre os próprios clientes, que serão analisados pelas autoridades americanas, e ainda não se sabe quanto tempo cada licença vai levar.
+
+Na nossa leitura, a regra transforma inventário de infraestrutura e cadastro de clientes em requisito de compra. Empresas que dependem de GPU no Brasil vão precisar saber com precisão onde cada equipamento está, quem o usa e de onde vem cada acesso remoto.
+
+A Rhema ajuda empresas a mapear infraestrutura, fornecedores e dados que essas regras passam a exigir. Fale com a gente: contato@rhematecnologia.com
+
+Instagram: instagram.com/rhema_tecnologia
+
+Fontes: BIS, regra provisória de novembro de 2026; BBC News Brasil (22/12/2026); análises de Akin Gump e GHY (novembro de 2026).
+
+#inteligênciaartificial #semicondutores #datacenter #compliance #rhematecnologia
