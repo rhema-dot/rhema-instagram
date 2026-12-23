@@ -1,0 +1,17 @@
+Austrália, Japão, França e Suíça decidiram tirar do ar parte dos serviços públicos online durante as festas de fim de ano. O regulador australiano de empresas suspendeu registros e portais até 4 de janeiro. No Japão, a agência reguladora de medicamentos e a agência de cooperação internacional desligam sistemas de 28/12 a 4/1. Na França, o principal órgão de pesquisa do país desativa cerca de 20 aplicações. Na Suíça, o cantão de Basel-Stadt bloqueou o acesso de quem está fora do país.
+
+Nenhum desses órgãos relatou invasão. As medidas são preventivas: com equipes reduzidas no recesso e ferramentas de IA que procuram falhas a qualquer hora, os governos preferiram diminuir a superfície de ataque.
+
+O raciocínio lembra o do terrorismo. Uma ameaça de bomba já esvazia escolas e aeroportos e leva governos a mudar planos. No crime digital, a simples expectativa de um ataque tirou do ar serviços usados por milhões de pessoas.
+
+O custo de um ataque real explica a cautela. No Brasil, um vazamento de dados custa em média R$ 7,44 milhões, segundo levantamento de 2026. No Reino Unido, o ataque à Jaguar Land Rover parou a produção por cerca de cinco semanas e custou à economia do país aproximadamente £ 1,9 bilhão, com mais de 5 mil empresas afetadas.
+
+Canadá e União Europeia já orientam a população a se preparar para ficar até 72 horas sem serviços essenciais: dinheiro vivo em notas pequenas, mais de uma forma de pagamento, água, comida, remédios, rádio e lanterna, e um plano da família para quando internet e celular caírem.
+
+Para empresas, o exercício é o mesmo: saber o que continua funcionando se os sistemas ficarem três dias fora do ar.
+
+A Rhema ajuda empresas a reduzir a superfície de ataque, monitorar o ambiente nos períodos de equipe reduzida e manter a operação quando o incidente acontece. Fale com a gente: contato@rhematecnologia.com
+
+LinkedIn da Rhema: busque Rhema Tecnologia
+
+#cibersegurança #segurançadainformação #ciberataque #continuidadedenegócios #rhematecnologia

@@ -1,0 +1,83 @@
+O medo como arma: o que o recesso offline dos governos ensina sobre risco cibernético
+
+Nesta semana, órgãos públicos de quatro países anunciaram que vão desligar parte dos seus serviços online durante as festas de fim de ano. Nenhum deles relatou invasão. A decisão é preventiva e parte de uma conta simples: com equipes reduzidas no recesso e ataques cada vez mais automatizados, manter certos sistemas no ar passou a ser considerado arriscado demais.
+
+O episódio mostra três coisas que interessam a qualquer empresa: o tamanho do prejuízo que um ataque real causa, o efeito que a simples ameaça já produz e o tipo de preparação que governos começaram a pedir à própria população.
+
+O que foi desligado
+
+Na Austrália, a Australian Securities and Investments Commission (ASIC), que regula empresas e o mercado financeiro, suspendeu desde 23 de dezembro até 4 de janeiro seus registros online, o cadastro de empresas e nomes comerciais e o envio de documentos. A ASIC chamou a decisão de medida de precaução, tomada depois que o Australian Signals Directorate (ASD), agência de inteligência de sinais do país, recomendou aos órgãos federais reduzir sua superfície de ataque. Segundo a ABC News, outros sistemas dos departamentos de Emprego e do Tesouro e um canal de reclamações ligado ao fisco também saem do ar. A diretora-geral do ASD, Abigail Bradshaw, disse que esses órgãos estão priorizando a segurança em vez da disponibilidade, conforme orientação do governo. A ABC informa ainda que os incidentes registrados pelo ASD no país subiram de 639 para 1.089 desde 1º de julho.
+
+No Japão, a Pharmaceuticals and Medical Devices Agency (PMDA), reguladora de medicamentos e dispositivos médicos, vai suspender serviços online de 28 de dezembro a 4 de janeiro. Em anos anteriores, a agência aceitava documentos eletrônicos durante o feriado de Ano-Novo. Desta vez, justificou a mudança pela capacidade reduzida de responder a ataques no período. A Japan International Cooperation Agency (JICA) também tira do ar seu portal de vagas e capacitação na mesma janela.
+
+Na França, o CNRS, principal órgão de pesquisa científica do país, vai desativar cerca de 20 aplicações consideradas não essenciais de 24 de dezembro a 4 de janeiro. Segundo a imprensa especializada, um comunicado interno classificou o nível de ameaça como sem precedentes.
+
+Na Suíça, os cantões de Basel-Stadt e Basel-Landschaft restringiram seus serviços online a usuários localizados no país até 4 de janeiro. O argumento é que ferramentas de IA conseguem procurar vulnerabilidades 24 horas por dia, inclusive quando as equipes de segurança estão de folga.
+
+Por que agora
+
+O recesso de fim de ano sempre foi um período sensível. Há menos gente monitorando alertas, aprovações demoram mais e uma correção urgente pode esperar dias. O que mudou é a velocidade do outro lado. Ferramentas de IA reduziram o tempo entre a divulgação de uma falha e sua exploração, e um atacante não precisa mais de uma equipe grande para varrer milhares de sistemas em busca de uma porta aberta.
+
+Os governos têm dado sinais claros de preocupação. O primeiro-ministro do Canadá, Mark Carney, afirmou durante a cúpula do G20 que a escala dos ataques cibernéticos provavelmente aumentou dez vezes nos últimos meses. Na França, o primeiro-ministro Sébastien Lecornu disse que o país registra em média três vazamentos de dados por dia desde o início de 2026 e anunciou 200 milhões de euros para aplicações, ferramentas de detecção e criptografia pós-quântica.
+
+O prejuízo de um ataque real
+
+A cautela tem base econômica. O relatório Cost of a Data Breach 2026, da IBM com o Ponemon Institute, calcula o custo médio global de uma violação de dados em US$ 4,99 milhões, alta de 12% sobre o ano anterior e recorde da série. No Brasil, a média chegou a R$ 7,44 milhões, também recorde. Na saúde, setor com o maior custo no país, a conta média passou de R$ 12,5 milhões por incidente.
+
+Casos individuais mostram como o dano se espalha. O ataque à Jaguar Land Rover, em 2025, parou a produção da montadora por cerca de cinco semanas. O Cyber Monitoring Centre, entidade independente do Reino Unido, estimou o impacto na economia britânica em aproximadamente £ 1,9 bilhão, com mais de 5 mil organizações afetadas na cadeia de fornecedores. O governo britânico chegou a oferecer garantia de empréstimo de £ 1,5 bilhão para evitar a quebra de fornecedores.
+
+Na Austrália, a ABC News relata que mais de 50 empresas foram atingidas neste ano, entre elas Woolworths e Australia Post, e que o governo espera uma segunda onda de golpes com dados roubados durante o verão.
+
+A lógica do terrorismo
+
+O terrorismo não depende só do dano físico que causa. Seu efeito principal é o medo, e o medo muda comportamentos e decisões. Uma ameaça de bomba, mesmo falsa, esvazia escolas, fecha aeroportos e cancela eventos. Governos alteram rotinas, reforçam controles e assumem custos sem que nenhum ataque tenha acontecido.
+
+O crime digital começa a produzir o mesmo efeito. Grupos de ransomware já operam com a ameaça como principal ferramenta: o resgate exigido serve para evitar a divulgação dos dados ou uma paralisação prolongada. Agora, a expectativa de ataques levou governos a tirar do ar serviços usados por milhões de pessoas e empresas durante duas semanas. Quem precisava registrar uma empresa na Austrália ou enviar um documento a um regulador japonês vai esperar até janeiro, e nenhum criminoso precisou agir para isso.
+
+As decisões desses órgãos são gestão de risco razoável: desligar um sistema não essencial por duas semanas custa menos que recuperar um ambiente comprometido. A comparação com o terrorismo não sugere que os governos estejam errados. Ela mostra que o risco cibernético passou a ter efeito sobre decisões públicas mesmo antes de se materializar, e que esse custo recai sobre quem depende dos serviços.
+
+Dinheiro vivo e 72 horas de autonomia
+
+O sinal mais claro dessa mudança está nas orientações dadas diretamente à população.
+
+No Canadá, o governo federal publicou em dezembro uma lista de preparação para interrupções digitais. Ela parte da premissa de que um ataque cibernético pode afetar energia, bancos, telecomunicações e outros serviços essenciais por pelo menos 72 horas. As recomendações incluem manter uma pequena reserva de dinheiro vivo em notas pequenas, ter mais de uma forma de pagamento, guardar suprimentos para toda a família por pelo menos três dias, imprimir extratos bancários e documentos médicos importantes, testar mapas que funcionem sem internet e combinar um plano familiar para o caso de queda do celular e da internet. A lista também alerta para golpes com IA que tentam explorar esse tipo de situação. Na Nova Zelândia, o banco central sugeriu que as pessoas considerem manter conta em um segundo banco para continuar pagando contas se o principal sair do ar.
+
+Na União Europeia, a Comissão Europeia lançou em março de 2025 sua estratégia de preparação, que inclui ataques cibernéticos entre os riscos a considerar e recomenda que cada cidadão consiga se manter por pelo menos 72 horas sem ajuda externa. Ao apresentar a estratégia, a comissária Hadja Lahbib listou itens como água, comida, lanterna, carregador portátil, rádio, dinheiro em espécie e medicamentos. Em novembro de 2026, a Comissão publicou diretrizes que detalham essa preparação para falhas de energia, comunicação, transporte e serviços de pagamento. As orientações europeias cobrem também desastres naturais e crises militares, e os ataques cibernéticos aparecem ao lado desses riscos.
+
+Para quem trabalha com segurança, a mensagem dessas orientações é direta: governos passaram a admitir publicamente que a infraestrutura digital pode falhar por dias e que a população precisa de um plano para esse cenário.
+
+O que as empresas podem tirar disso
+
+Se governos estão pedindo aos cidadãos um plano para 72 horas sem serviços digitais, empresas precisam de um plano equivalente para suas operações. Algumas providências valem para o recesso e para o resto do ano:
+
+1. Reduzir a superfície de ataque. Saber quais sistemas estão expostos à internet e desligar ou restringir o que não é essencial nos períodos de equipe reduzida. A restrição geográfica adotada em Basel é um exemplo de medida simples quando o público é local.
+
+2. Definir quem decide. Deixar registrado, antes do recesso, quem pode autorizar uma correção urgente ou tirar um sistema do ar, com contatos atualizados e substitutos.
+
+3. Manter monitoramento contínuo. Alertas sem ninguém para analisar não protegem. Nos feriados, o monitoramento precisa de cobertura real, interna ou contratada.
+
+4. Testar a recuperação. Backups isolados da rede principal e testados com restauração completa são a diferença entre dias e semanas de paralisação.
+
+5. Planejar a operação sem sistemas. Identificar o que a empresa consegue fazer por 72 horas sem ERP, e-mail ou internet: como atender clientes, como receber, como pagar fornecedores e onde estão os contatos impressos.
+
+6. Preparar clientes e equipe contra golpes. Paralisações e vazamentos costumam ser seguidos por fraudes que usam o nome da empresa. Avisar antes quais canais são oficiais reduz o dano.
+
+Onde a Rhema entra
+
+A Rhema Tecnologia projeta, integra e opera serviços de cibersegurança com escopo definido, execução controlada e evidências verificáveis. Ajudamos empresas a mapear e reduzir a superfície de ataque, monitorar o ambiente nos períodos críticos e estruturar a resposta e a continuidade da operação quando um incidente acontece.
+
+Se a sua empresa quer revisar a exposição antes do recesso ou montar um plano de continuidade, fale com a gente: contato@rhematecnologia.com
+
+Instagram: instagram.com/rhema_tecnologia
+
+Fontes
+
+ABC News (Austrália): "ASIC, government agencies to go offline to avoid cyber attack over holiday period", 23/12/2026.
+Cointelegraph e BeInCrypto: cobertura das suspensões na Austrália, Japão, França e Suíça, dezembro de 2026.
+AFP, via Khaleej Times: orientações do governo do Canadá e declaração de Mark Carney, 17/12/2026.
+Global News (Canadá): lista federal de preparação para interrupções digitais e orientação do banco central da Nova Zelândia, dezembro de 2026.
+Governo da França (info.gouv.fr): plano de ação do primeiro-ministro para a proteção digital do Estado, 2026.
+Reuters: estratégia de preparação da União Europeia, 26/03/2025.
+Euronews: diretrizes de preparação da União Europeia, novembro de 2026.
+IBM e Ponemon Institute: Cost of a Data Breach Report 2026.
+Cyber Monitoring Centre: relatório sobre o ataque à Jaguar Land Rover, 22/10/2025.
