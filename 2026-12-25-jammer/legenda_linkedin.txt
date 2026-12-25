@@ -1,0 +1,22 @@
+Em Los Angeles, quadrilhas estão usando bloqueadores de sinal (jammers) para desligar câmeras e alarmes sem fio antes de invadir casas. Segundo a ABC7, foram cerca de 30 furtos e tentativas nas duas primeiras semanas de dezembro, principalmente em West Los Angeles, Brentwood e Hollywood Hills. A polícia de Los Angeles criou uma força-tarefa, e o chefe de polícia Jim McDonnell disse que gangues rivais passaram a atuar juntas nesses crimes.
+
+Num dos casos, em Sherman Oaks, os ladrões esconderam um rastreador GPS embaixo do carro do morador. Quando ele saiu para a academia, entraram pelo andar de cima e levaram quase US$ 1 milhão em objetos de valor. A casa tinha câmeras e sensores nas portas, mas o bloqueador derrubou a conexão.
+
+O mecanismo é simples. O jammer emite ruído na mesma faixa usada pelo Wi-Fi. Câmeras e alarmes que dependem da rede sem fio perdem a conexão, deixam de avisar o morador ou a central e, sem gravação local, não registram a invasão. A técnica não é nova em Los Angeles: a polícia já tinha feito alertas em 2024 e 2025, e prisões em maio de 2026 apreenderam bloqueadores com quadrilhas da região.
+
+No Brasil, o equipamento é conhecido como "capetinha". A Anatel restringe o uso de bloqueadores de sinal a órgãos públicos autorizados, como Forças Armadas e segurança pública, mas o aparelho circula no mercado paralelo e já aparece em furtos de veículos e em apreensões policiais.
+
+A recomendação da polícia de Los Angeles é cabear alarmes e câmeras e usar bateria de reserva. Acrescentamos três pontos:
+- gravação local, além da nuvem, para que a imagem exista mesmo sem conexão;
+- alarme configurado para disparar quando perde a comunicação, em vez de ficar em silêncio;
+- verificação periódica de veículos de pessoas expostas, já que o rastreador foi o que indicou o momento da invasão.
+
+Para empresas, a lição é a mesma. Sistemas de segurança que dependem de um único meio sem fio têm um ponto de falha que qualquer pessoa com um aparelho barato consegue explorar.
+
+A Rhema avalia redes e dispositivos conectados de empresas para que a segurança não dependa de um único sinal. Fale com a gente: contato@rhematecnologia.com
+
+Instagram: instagram.com/rhema_tecnologia
+
+Fontes: ABC7 Los Angeles (17 e 23/12/2026); Los Angeles Times; Washington Times (21/12/2026); NBC Los Angeles; Anatel.
+
+#segurança #cibersegurança #wifi #segurançaeletrônica #rhematecnologia
