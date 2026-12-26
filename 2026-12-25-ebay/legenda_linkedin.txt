@@ -11,7 +11,7 @@ Contagens de "linhas" em anúncios desse tipo costumam incluir duplicidades, dad
 
 Isso não reduz o risco para quem aparece na base. Nome, endereço, telefone e data de nascimento são suficientes para phishing direcionado e fraude de identidade, sejam os dados de 2014 ou de agora. A orientação para clientes é desconfiar de mensagens em nome do eBay, conferir pedidos direto no app ou no site e ativar a verificação em duas etapas.
 
-Para empresas, o caso mostra a importância de ter um processo para avaliar alegações de vazamento antes de reagir: verificar se os dados batem com a base real, se já circularam antes e qual é o risco concreto para os clientes. Uma resposta precipitada pode confirmar um incidente que não existiu. A demora pode deixar clientes expostos a golpes.
+Empresas precisam de um processo para avaliar alegações de vazamento antes de reagir: verificar se os dados batem com a base real, se já circularam antes e qual é o risco concreto para os clientes. Uma resposta precipitada pode confirmar um incidente que não existiu. A demora pode deixar clientes expostos a golpes.
 
 A Rhema ajuda empresas a verificar alegações de vazamento e a preparar a resposta. Fale com a gente: contato@rhematecnologia.com
 
