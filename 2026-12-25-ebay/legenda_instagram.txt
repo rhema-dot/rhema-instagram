@@ -1,0 +1,16 @@
+No dia de Natal, um criminoso anunciou em um fórum clandestino uma base com 13,3 milhões de registros que ele atribui a clientes do eBay. Segundo o anúncio, os dados incluem nome, e-mail, endereço, telefone e data de nascimento de pessoas de vários países.
+
+Por enquanto, é só uma alegação. O anúncio não trouxe amostra dos dados nem prova de que eles saíram dos sistemas do eBay, e a empresa não confirmou nenhum incidente.
+
+Há motivos para desconfiar. A conta que publicou é nova e tem pouca reputação no fórum. Um arquivo chamado "eBay.rar" já circulava em agregadores de vazamentos desde julho de 2026. E os campos listados são os mesmos do vazamento real que o eBay sofreu em 2014, quando a empresa pediu que 145 milhões de usuários trocassem a senha. Bases antigas costumam ser reembaladas e anunciadas como novas.
+
+Mesmo dado antigo serve para golpe. Nome, endereço e data de nascimento bastam para montar um e-mail convincente em nome da empresa. Se você tem conta no eBay:
+- desconfie de e-mails e mensagens que pedem pagamento, senha ou confirmação de dados;
+- confira pedidos e alertas direto no app ou no site;
+- ative a verificação em duas etapas.
+
+A Rhema ajuda empresas a verificar alegações de vazamento e a preparar a resposta. Fale com a gente: contato@rhematecnologia.com
+
+LinkedIn: linkedin.com/company/rhematecnologia
+
+#cibersegurança #vazamentodedados #ebay #golpes #rhematecnologia
