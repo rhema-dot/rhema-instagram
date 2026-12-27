@@ -6,11 +6,11 @@ Segundo a reportagem, as ferramentas de IA foram usadas para tentar criar malwar
 
 O caso também atingiu o setor corporativo: computadores de pelo menos cinco funcionários da Binance, entre eles dois executivos, foram invadidos. A Binance afirmou ter corrigido as invasões e não ter encontrado perdas ligadas a elas.
 
-Para empresas, dois pontos se destacam:
+Para empresas, o caso traz duas lições:
 - o vetor principal continua sendo a confiança entre pessoas, agora reforçada por vídeo e por perfis montados com IA;
 - o momento crítico é o pedido para instalar algo ou rodar um comando, e esse comportamento pode ser treinado e monitorado.
 
-Duas medidas reduzem bastante o risco: uma regra clara de que nenhuma instalação ou comando é feito a pedido de alguém durante uma chamada, e monitoramento dos computadores para detectar execução de comandos e programas fora do padrão.
+Duas medidas reduzem o risco: uma regra clara de que nenhuma instalação ou comando é feito a pedido de alguém durante uma chamada, e monitoramento dos computadores para detectar execução de comandos e programas fora do padrão.
 
 A Rhema prepara equipes contra engenharia social e monitora computadores para detectar o malware que chega depois do golpe. Fale com a gente: contato@rhematecnologia.com
 
