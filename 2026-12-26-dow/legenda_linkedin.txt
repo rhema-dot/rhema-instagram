@@ -1,0 +1,21 @@
+Em 24 de dezembro, o Departamento de Guerra dos EUA (nome que o governo Trump passou a usar para o Departamento de Defesa) divulgou o resumo não classificado da sua estratégia cibernética de 2026. O memorando de abertura, assinado pelo secretário Pete Hegseth, diz que o departamento não vai mais permanecer em postura defensiva no ciberespaço e que o domínio cibernético será tratado como campo de guerra.
+
+A estratégia se organiza em três prioridades: integrar a ação cibernética a todos os domínios militares, contestar ameaças no ciberespaço e reorganizar as forças cibernéticas, com a implementação do modelo CYBERCOM 2.0. O plano de ação traz 10 iniciativas. A China é o único adversário citado nominalmente. Como observaram Defense One e SiliconANGLE, a estratégia de 2023 também mencionava Rússia, Irã e Coreia do Norte.
+
+Três pontos do documento têm relação direta com o trabalho de segurança em empresas:
+
+1. Velocidade. O texto afirma que avanços em IA e aprendizado de máquina permitem que um conjunto maior de atores automatize a exploração de vulnerabilidades e comprima o tempo dos ataques. A resposta prevista é automatizar a defesa e caçar ameaças em velocidade de máquina, com equipes humanas trabalhando ao lado de sistemas com IA.
+
+2. Setor privado como defensor. O documento reconhece que empresas operam grande parte da infraestrutura digital por onde os adversários se movem e as descreve como defensoras de linha de frente. Propõe sair de um modelo de simples troca de informações para mecanismos conjuntos de caça a ameaças e defesa ativa, e cria o conceito de Cyber Effects as a Service (CEaaS), em que empresas entregam resultados operacionais sob direção do governo.
+
+3. Operar em ambiente degradado. Onde a dependência de sistemas externos vulneráveis não puder ser eliminada, o departamento diz que vai treinar para continuar operando durante ataques ou quedas.
+
+A estratégia é militar e reflete prioridades de política externa dos EUA, que têm defensores e críticos. Para uma empresa brasileira, o que ela confirma é técnico: o tempo entre a descoberta de uma falha e sua exploração está caindo, e quem opera infraestrutura precisa de monitoramento contínuo, resposta definida antes do incidente e um plano para manter a operação quando os sistemas falham.
+
+A Rhema projeta e opera serviços de cibersegurança com monitoramento contínuo e resposta definida. Fale com a gente: contato@rhematecnologia.com
+
+Instagram: instagram.com/rhema_tecnologia
+
+Fontes: Departamento de Guerra dos EUA, 2026 Cyber Strategy, resumo não classificado (24/12/2026); DefenseScoop; Defense One; SiliconANGLE.
+
+#cibersegurança #inteligênciaartificial #defesacibernética #segurançadainformação #rhematecnologia
