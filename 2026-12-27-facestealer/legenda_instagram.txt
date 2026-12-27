@@ -1,0 +1,18 @@
+Hackers ligados à Coreia do Norte usaram ferramentas de inteligência artificial comerciais em um golpe que roubou mais de US$ 400 milhões em criptomoedas, segundo o FBI. Registros da operação, batizada de FaceStealer, mostram acessos a ChatGPT, Gemini, Claude e Grok.
+
+O golpe começava com uma mensagem de alguém conhecido convidando para uma videochamada. Na chamada, o áudio "não funcionava", e o criminoso pedia para a vítima atualizar um aplicativo ou colar um comando no terminal para resolver. Esse passo instalava um malware que dava acesso ao computador, com senhas, documentos e carteiras de criptomoedas. A gravação da vítima pela webcam era usada depois para enganar os contatos dela. O FBI encontrou mais de 900 vídeos desse tipo.
+
+As IAs foram usadas, entre outras coisas, para tentar criar programas que capturam senhas, perguntar como escapar de antivírus e procurar carteiras de criptomoedas em arquivos roubados. As empresas responsáveis pelas ferramentas encerraram contas ligadas à operação.
+
+Os sinais de alerta são simples:
+- chamada em que o áudio falha e alguém sugere uma "correção";
+- pedido para instalar programa ou rodar comando durante a conversa;
+- pressa para resolver tudo na mesma ligação.
+
+Na dúvida, desligue e confirme a identidade da pessoa por outro canal.
+
+A Rhema prepara equipes contra engenharia social e monitora computadores para detectar o malware que chega depois do golpe. Fale com a gente: contato@rhematecnologia.com
+
+LinkedIn: linkedin.com/company/rhematecnologia
+
+#cibersegurança #engenhariasocial #inteligênciaartificial #golpes #rhematecnologia

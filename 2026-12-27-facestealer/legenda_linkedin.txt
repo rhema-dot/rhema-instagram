@@ -1,0 +1,21 @@
+Hackers ligados à Coreia do Norte usaram ferramentas de IA comerciais na operação FaceStealer, uma campanha de engenharia social que, segundo o FBI, roubou mais de US$ 400 milhões em criptomoedas. Uma investigação do Wall Street Journal, publicada no Brasil pelo Olhar Digital em 27/12, analisou registros de um servidor da operação e encontrou acessos a ChatGPT, Gemini, Claude e Grok entre novembro de 2025 e novembro de 2026.
+
+O roteiro do golpe era sempre parecido. O criminoso se passava por um contato conhecido e marcava uma videochamada. Durante a chamada, o áudio "falhava", e a vítima era orientada a atualizar um aplicativo ou colar um comando no terminal. Esse passo instalava malware com acesso ao computador, de onde saíam senhas, documentos e criptomoedas. As gravações feitas pela webcam viravam isca para os próximos alvos. Ao apreender a infraestrutura da campanha em novembro, o Departamento de Justiça dos EUA encontrou mais de 900 vídeos de vítimas.
+
+Segundo a reportagem, as ferramentas de IA foram usadas para tentar criar malware que captura senhas e teclas digitadas, perguntar como fazer um programa malicioso passar despercebido por antivírus, manipular agendamentos via API e procurar carteiras de criptomoedas em arquivos roubados. A Symantec identificou ainda um sistema que montava perfis psicológicos para escolher quem imitar. Anthropic e OpenAI informaram ter encerrado contas ligadas à operação, e o Google disse que proíbe esse uso de seus serviços.
+
+O caso também atingiu o setor corporativo: computadores de pelo menos cinco funcionários da Binance, entre eles dois executivos, foram invadidos. A Binance afirmou ter corrigido as invasões e não ter encontrado perdas ligadas a elas.
+
+Para empresas, dois pontos se destacam:
+- o vetor principal continua sendo a confiança entre pessoas, agora reforçada por vídeo e por perfis montados com IA;
+- o momento crítico é o pedido para instalar algo ou rodar um comando, e esse comportamento pode ser treinado e monitorado.
+
+Duas medidas reduzem bastante o risco: uma regra clara de que nenhuma instalação ou comando é feito a pedido de alguém durante uma chamada, e monitoramento dos computadores para detectar execução de comandos e programas fora do padrão.
+
+A Rhema prepara equipes contra engenharia social e monitora computadores para detectar o malware que chega depois do golpe. Fale com a gente: contato@rhematecnologia.com
+
+Instagram: instagram.com/rhema_tecnologia
+
+Fontes: Wall Street Journal e Olhar Digital (27/12/2026); FBI e Departamento de Justiça dos EUA (novembro de 2026); BleepingComputer; Symantec.
+
+#cibersegurança #engenhariasocial #inteligênciaartificial #threatintelligence #rhematecnologia
