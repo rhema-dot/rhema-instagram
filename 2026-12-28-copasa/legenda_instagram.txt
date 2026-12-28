@@ -4,7 +4,7 @@ A amostra publicada mostra nome, celular, e-mail, CPF ou CNPJ e senhas em format
 
 Por enquanto, é uma alegação. O vazamento não foi confirmado de forma independente e a Copasa não se manifestou.
 
-Mesmo sem confirmação, vale se proteger. Nome, CPF e celular juntos permitem montar uma cobrança falsa ou um aviso de corte de água bem convincente. Se você é cliente da Copasa:
+Mesmo sem confirmação, os clientes podem se proteger. Nome, CPF e celular juntos permitem montar uma cobrança falsa ou um aviso de corte de água bem convincente. Se você é cliente da Copasa:
 - desconfie de cobranças, avisos de corte e links recebidos por SMS ou WhatsApp;
 - pague contas só pelo app, pelo site ou pelos canais oficiais da empresa;
 - troque a senha do portal e de qualquer outro serviço em que você use a mesma senha.
