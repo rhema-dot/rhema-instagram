@@ -1,0 +1,18 @@
+Um criminoso anunciou nesta segunda-feira, em um fórum clandestino, dados que ele atribui a mais de 50 mil cadastros da Copasa, a companhia de saneamento de Minas Gerais.
+
+A amostra publicada mostra nome, celular, e-mail, CPF ou CNPJ e senhas em formato cifrado (hash). As contas foram criadas em janeiro de 2026, o que indica dados de um portal de clientes. O arquivo completo está liberado só para membros pagantes do fórum.
+
+Por enquanto, é uma alegação. O vazamento não foi confirmado de forma independente e a Copasa não se manifestou.
+
+Mesmo sem confirmação, vale se proteger. Nome, CPF e celular juntos permitem montar uma cobrança falsa ou um aviso de corte de água bem convincente. Se você é cliente da Copasa:
+- desconfie de cobranças, avisos de corte e links recebidos por SMS ou WhatsApp;
+- pague contas só pelo app, pelo site ou pelos canais oficiais da empresa;
+- troque a senha do portal e de qualquer outro serviço em que você use a mesma senha.
+
+Se o vazamento for confirmado e houver risco relevante para os clientes, a lei dá à empresa 3 dias úteis para comunicar a ANPD e as pessoas afetadas.
+
+A Rhema ajuda empresas a verificar alegações de vazamento e a proteger portais de clientes. Fale com a gente: contato@rhematecnologia.com
+
+LinkedIn: linkedin.com/company/rhematecnologia
+
+#cibersegurança #vazamentodedados #lgpd #golpes #rhematecnologia

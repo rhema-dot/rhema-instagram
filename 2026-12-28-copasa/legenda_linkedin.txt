@@ -1,0 +1,22 @@
+Um criminoso que usa o nome "DBHunter" anunciou nesta segunda-feira (28/12), em um fórum clandestino, uma base que ele atribui a mais de 50 mil cadastros da Copasa, companhia de saneamento de Minas Gerais privatizada em junho de 2026.
+
+A amostra publicada traz nome completo, celular, e-mail, CPF ou CNPJ e hashes de senha. As datas de criação das contas são de janeiro de 2026, o que sugere dados de um portal de clientes. O arquivo completo foi restrito a membros pagantes do fórum.
+
+É uma alegação sem confirmação independente, e a Copasa não se manifestou até agora.
+
+Três pontos merecem atenção:
+- a combinação de CPF, celular e hash de senha aumenta o risco de tomada de contas, principalmente para quem reutiliza senhas;
+- dados de concessionárias de serviços essenciais são matéria-prima para golpes de cobrança e de aviso de corte, que exploram a urgência do cliente;
+- a força do hash usado define quanto tempo a senha resiste. Algoritmos antigos ou sem salt caem rápido com o poder de processamento disponível hoje.
+
+Se o incidente for confirmado e puder causar risco ou dano relevante aos titulares, a Resolução CD/ANPD nº 15/2024 exige comunicação à ANPD e aos afetados em até 3 dias úteis.
+
+Para quem opera portais de clientes, o caso serve de checklist: hash de senha com algoritmo moderno e salt, autenticação em dois fatores, monitoramento de acessos anômalos e um processo pronto para avaliar alegações de vazamento assim que elas aparecem, antes que os golpes comecem.
+
+A Rhema ajuda empresas a verificar alegações de vazamento e a proteger portais de clientes. Fale com a gente: contato@rhematecnologia.com
+
+Instagram: instagram.com/rhema_tecnologia
+
+Fontes: anúncio em fórum criminoso (28/12/2026), sem verificação independente; ANPD, Resolução CD/ANPD nº 15/2024; Metrópoles e Diário do Comércio sobre a privatização da Copasa (junho de 2026).
+
+#cibersegurança #vazamentodedados #lgpd #infraestruturacrítica #rhematecnologia
