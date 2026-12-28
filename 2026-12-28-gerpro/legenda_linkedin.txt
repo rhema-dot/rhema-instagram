@@ -1,0 +1,23 @@
+Um vendedor em um fórum clandestino anunciou nesta segunda-feira (28/12) um arquivo de 16,71 GB que atribui à GERPRO, plataforma brasileira de gestão de processos jurídicos e advocacia.
+
+Segundo o anúncio, o arquivo reúne 16 bases lógicas de 237 empresas clientes e inclui:
+- 4.739.935 registros de partes, com nome, CPF ou CNPJ, data de nascimento, endereço, telefone, e-mail e nome dos pais;
+- 3.943.805 processos, 59,3 milhões de movimentações processuais e 18 milhões de documentos;
+- 15.980 contas de usuários, das quais 13.469 com senha em MD5 aparentemente sem salt;
+- 7,45 milhões de logs de acesso, 6,92 milhões de registros financeiros e 1,86 milhão de e-mails armazenados.
+
+É uma alegação sem confirmação. O vendedor mostrou poucas linhas de amostra, não indicou vetor de invasão e não há verificação independente dos números. A GERPRO não se manifestou.
+
+Se for autêntico, o caso tem dois agravantes. O primeiro é o efeito em cadeia: um único fornecedor de software concentra dados de centenas de escritórios e de seus clientes. O segundo é o armazenamento de senhas em MD5 sem salt, que permite recuperar senhas fracas em segundos e facilita a tomada de contas em outros serviços onde a senha se repete.
+
+Dados processuais combinados com CPF e contato também alimentam o golpe do falso advogado, em que criminosos citam detalhes reais do processo e pedem pagamento para liberar valores.
+
+Para escritórios e departamentos jurídicos, o episódio reforça perguntas que deveriam fazer parte da contratação de qualquer sistema: como as senhas são armazenadas, como os dados de cada cliente são separados, quem acessa a base e em quanto tempo o fornecedor comunica um incidente. Pela Resolução CD/ANPD nº 15/2024, incidentes com risco relevante precisam ser comunicados à ANPD e aos titulares em até 3 dias úteis.
+
+A Rhema ajuda empresas a avaliar fornecedores de software e a verificar alegações de vazamento. Fale com a gente: contato@rhematecnologia.com
+
+Instagram: instagram.com/rhema_tecnologia
+
+Fonte: anúncio em fórum criminoso (28/12/2026), sem verificação independente; ANPD, Resolução CD/ANPD nº 15/2024.
+
+#cibersegurança #vazamentodedados #lgpd #legaltech #rhematecnologia

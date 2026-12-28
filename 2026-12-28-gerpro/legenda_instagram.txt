@@ -1,0 +1,15 @@
+Um criminoso anunciou nesta segunda-feira, em um fórum clandestino, um arquivo de 16,7 GB que ele atribui à GERPRO, plataforma brasileira de gestão de processos jurídicos usada por escritórios de advocacia e empresas.
+
+Segundo o anúncio, a base reúne dados de 237 empresas clientes da plataforma: 4,7 milhões de pessoas envolvidas em processos, com nome, CPF ou CNPJ, data de nascimento, endereço, telefone, e-mail e nome dos pais, além de 3,9 milhões de processos, 59 milhões de movimentações, 18 milhões de documentos, registros financeiros e logs de acesso.
+
+Por enquanto, é uma alegação. O vendedor mostrou poucas linhas de amostra, não explicou como teria obtido os dados e a GERPRO não se manifestou.
+
+Um detalhe do anúncio chama atenção: 13,4 mil senhas de usuários estariam guardadas em MD5, aparentemente sem salt. É um método antigo, que permite descobrir senhas fracas em segundos com um computador comum.
+
+Se você usa a plataforma ou trabalha em um escritório que usa, troque a senha e não repita essa senha em outros serviços. Partes de processos devem desconfiar de contatos que citam dados do processo e pedem pagamento para "liberar" valores, golpe comum no Brasil.
+
+A Rhema ajuda empresas a avaliar fornecedores de software e a verificar alegações de vazamento. Fale com a gente: contato@rhematecnologia.com
+
+LinkedIn: linkedin.com/company/rhematecnologia
+
+#cibersegurança #vazamentodedados #lgpd #direito #rhematecnologia
