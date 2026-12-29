@@ -1,0 +1,18 @@
+A corretora de criptomoedas Brasil Bitcoin foi alvo de um ataque nesta terça-feira. Os criminosos acessaram as carteiras quentes da empresa e retiraram cerca de US$ 4 milhões, aproximadamente R$ 22,7 milhões, em bitcoin, ether, XRP, solana e USDT. O cálculo é de empresas que rastreiam transações em blockchain. Só em bitcoin, foram 26,42 BTC.
+
+A Brasil Bitcoin ainda não se pronunciou sobre o ataque nem sobre eventuais prejuízos a clientes.
+
+Carteira quente é a carteira conectada à internet que a corretora usa para saques e movimentações do dia a dia. É mais prática e, por isso, mais exposta: quem obtém as chaves movimenta os fundos sem precisar de mais nada.
+
+É o segundo ataque a uma grande corretora brasileira este ano. Em novembro, o Mercado Bitcoin teve cerca de US$ 40 milhões desviados, poucos dias depois do roubo bilionário à Binance.
+
+Se você tem saldo em corretora:
+- acompanhe só os canais oficiais da empresa;
+- desconfie de mensagens de "reembolso" e de links que pedem login ou dados;
+- ative a verificação em duas etapas e restrinja os endereços autorizados para saque.
+
+A Rhema ajuda empresas a proteger chaves, acessos e operações financeiras críticas. Fale com a gente: contato@rhematecnologia.com
+
+LinkedIn: linkedin.com/company/rhematecnologia
+
+#cibersegurança #criptomoedas #bitcoin #segurançadainformação #rhematecnologia

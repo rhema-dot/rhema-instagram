@@ -1,0 +1,19 @@
+A corretora Brasil Bitcoin sofreu um ataque nesta terça-feira (29/12). Segundo a Exame, os invasores obtiveram acesso às carteiras quentes da empresa e retiraram fundos em bitcoin, ether, XRP, solana e USDT. O Scam Sniffer, que rastreia fraudes em blockchain, estima a saída em cerca de US$ 4 milhões (aproximadamente R$ 22,7 milhões). Antes, a SlowMist havia identificado US$ 1,83 milhão em saques suspeitos, a maior parte em bitcoin, com 26,42 BTC desviados. A corretora não respondeu ao pedido de posicionamento até a publicação da reportagem.
+
+É o segundo ataque a uma grande corretora brasileira em 2026. Em 2 de novembro, o Mercado Bitcoin confirmou um incidente que, segundo a Hypernative, movimentou cerca de US$ 40 milhões. A empresa conseguiu bloquear US$ 11,2 milhões e afirmou que os clientes não tiveram prejuízo. O caso veio dias depois do ataque à Binance, que perdeu cerca de US$ 6,3 bilhões em 29 de outubro.
+
+O ponto comum nesses episódios é a gestão de chaves. Carteiras quentes existem para dar liquidez a saques e operações, e por isso ficam conectadas. Quem chega às chaves, ou aos sistemas que assinam transações, movimenta os fundos em minutos. Algumas práticas reduzem esse risco:
+- manter na carteira quente apenas o saldo necessário para a operação do dia;
+- exigir múltiplas assinaturas ou módulos de segurança de hardware para movimentações;
+- definir limites e alertas automáticos para saídas fora do padrão, com bloqueio antes da confirmação;
+- isolar os sistemas que assinam transações e monitorar quem acessa esses sistemas, inclusive ferramentas internas e integrações.
+
+No caso Binance, o caminho até as carteiras passou por uma ferramenta interna da própria empresa. A proteção da chave depende também da proteção de tudo o que tem acesso a ela.
+
+A Rhema ajuda empresas a proteger chaves, acessos e operações financeiras críticas. Fale com a gente: contato@rhematecnologia.com
+
+Instagram: instagram.com/rhema_tecnologia
+
+Fontes: Exame (29/12/2026); Scam Sniffer e SlowMist; Tecnoblog e Folha de Pernambuco sobre o caso Mercado Bitcoin (novembro de 2026); Binance, relatório do incidente de 29/10/2026.
+
+#cibersegurança #criptomoedas #bitcoin #exchange #rhematecnologia
